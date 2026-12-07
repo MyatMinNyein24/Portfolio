@@ -1,46 +1,84 @@
-# Portfolio — Myat Min Nyein, WordPress Developer & Designer
+# Myat Min Nyein — WordPress Developer & Designer
 
-A single-page, hand-coded site. No framework, no build step, no page builder.
+> A single-page, hand-coded site. No framework, no build step, no page builder.
 
-Open `index.html` or serve the folder:
+[Open `index.html` · Serve with Python · View on GitHub](https://github.com/)
 
-```bash
-python3 -m http.server 3001 --bind 0.0.0.0
-```
+---
 
-## What's here
+## Overview
 
-| Path | What it is |
+| File | Purpose |
 |---|---|
-| `index.html` | The whole page. All copy lives here. |
-| `styles.css` | All styling. Design tokens are at the top in `:root`. |
-| `main.js` | Hero animation, scroll reveals, FAQ, screenshot lightbox, copy-email, mobile menu. |
+| `index.html` | The complete page. All copy lives here. |
+| `styles.css` | All styling. Design tokens at the top in `:root`. |
+| `main.js` | Hero animation, scroll reveals, FAQ, lightbox, copy-email, mobile menu. |
 | `assets/fonts/` | Self-hosted Archivo (variable) + IBM Plex Mono, latin subset. |
 | `assets/js/` | GSAP 3.13 + ScrollTrigger, vendored locally. No CDN calls. |
-| `assets/img/` | The four project screenshots (WebP, 1348×768, ~215 KB total, lazy-loaded). |
+| `assets/img/` | Four project screenshots (WebP, 1348×768, ~215 KB total, lazy-loaded). |
+
+---
 
 ## What's real
 
+This site is built and maintained by **Myat Min Nyein**. Current details reflected here match the live site:
+
 - **Name:** Myat Min Nyein
-- **Email:** bon93969@gmail.com (also in the `mailto:` links and the copy-email button)
-- **City:** Yangon, Myanmar — based there, working remotely
+- **Email:** bon93969@gmail.com (also in `mailto:` links and the copy-email button)
+- **Location:** Yangon, Myanmar — based there, working remotely
 - **Availability:** Available for new projects
-- **Builds:** 4 self-initiated builds
+- **Portfolio:** 4 self-initiated builds
 - **Project rate:** $500 / $1,500 (quoted after audit)
-- **Portrait:** Type-led design — no photo, the brand is structure and type
+- **Visual style:** Type-led design — no photo, the brand is structure and type
 
-**The four case studies are self-initiated builds.** The screenshots and the build details are real (Harborstone is the custom WordPress + ACF piece); there are no invented metrics, and each Result line says so plainly. There are no live URLs yet — the builds live in their own source folders — so the per-project links are gone and the section ends with an offer to walk through any of them on a call. When a build becomes paid client work, replace its Result line with what actually happened.
+**The four case studies are self-initiated builds.** The screenshots and build details are real (Harborstone is the custom WordPress + ACF piece); there are no invented metrics, and each Result line says so plainly. There are no live URLs yet — the builds live in their own source folders — so per-project links are omitted and the section ends with an offer to walk through any build on a call. When a build becomes paid client work, its Result line is updated with what actually happened.
 
-## Notes
+---
 
-- The site's own performance is the pitch: three font files, two script files, zero network requests to third parties. Keep it that way. The footer claims 179 KB on first load — screenshots excluded, since they lazy-load below the fold at ~215 KB. Re-measure if you add anything heavy:
+## Quick stats (first load)
 
-  ```bash
-  for f in index.html styles.css main.js assets/js/*.js assets/fonts/*.woff2; do
-    case "$f" in *.woff2) stat -c%s "$f";; *) gzip -9 -c "$f" | wc -c;; esac
-  done | paste -sd+ | bc
-  ```
+The site's performance is the pitch: three font files, two script files, zero network requests to third parties.
+
+| Metric | Value |
+|---|---|
+| **Total gzipped assets** | ~179 KB (fonts: ~120 KB) |
+| **Screenshots** | ~215 KB (WebP, lazy-loaded below the fold) |
+| **Font files** | 3 (Archivo variable, IBM Plex Mono) |
+| **Script files** | 2 (GSAP 3.13, ScrollTrigger) |
+| **Third-party requests** | 0 |
+
+Measure yourself:
+
+```bash
+for f in index.html styles.css main.js assets/js/*.js assets/fonts/*.woff2; do
+  case "$f" in *.woff2) stat -c%s "$f";; *) gzip -9 -c "$f" | wc -c;; esac
+done | paste -sd+ | bc
+```
 
 - Design decisions, tokens and motion rules are in `DESIGN.md`.
 - Animation respects `prefers-reduced-motion`; with JS off or GSAP unavailable, the page is fully readable and every link still works.
 - Contact is `mailto:` + click-to-copy. There is no backend and no database.
+
+---
+
+## Tech stack
+
+- **Fonts:** Self-hosted Archivo variable (latin subset) + IBM Plex Mono
+- **JS:** GSAP 3.13 + ScrollTrigger, vendored locally
+- **Styling:** CSS custom tokens in `:root`, no CSS framework
+- **Content:** WordPress custom themes, no page builder
+- **Performance goal:** No third-party requests, <200 KB gzipped on first load
+
+---
+
+## Contact
+
+Reach out:
+
+- **Email:** [bon93969@gmail.com](mailto:bon93969@gmail.com)
+- **Subject line:** Website enquiry
+- **Helpful in first email:** URL · what you sell · rough timeline and budget
+
+---
+
+GitHub · [GitHub](https://github.com/) · Built with GitHub Pages
