@@ -41,7 +41,7 @@ This site is built and maintained by **Myat Min Nyein**. Current details reflect
 - **Location:** Yangon, Myanmar — based there, working remotely
 - **Availability:** Available for new projects
 - **Portfolio:** 4 self-initiated builds
-- **Typical project rate:** $500 / $1,500 (quoted after audit)
+- **Typical project rate:** $500 - $1,500 (quoted after audit)
 - **Visual style:** Type-led design — no photo, the brand is structure and type
 
 **The four case studies are self-initiated builds.** The screenshots and build details are real (Harborstone is the custom WordPress + ACF piece); there are no invented metrics, and each Result line says so plainly. Each build has a live demo, linked from a button under its list on the site and from the demos table above. When a build becomes paid client work, its Result line is updated with what actually happened.
@@ -94,4 +94,4 @@ Reach out:
 
 ---
 
-GitHub · [GitHub](https://github.com/) · Built with GitHub Pages
+GitHub · [GitHub](https://github.com/)
