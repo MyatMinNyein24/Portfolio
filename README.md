@@ -34,7 +34,7 @@ grep -n 'data-tk' index.html
 | `city` | Yangon, Myanmar | Where you're based |
 | `availability` | [Month] | When you can start |
 | `years`, `projects` | [X], [XX] | Your real numbers, or delete the line |
-| `price-low`, `price-high` | £1,800 / £4,500 | Your real range |
+| `price-low`, `price-high` | $500 / $1500 | Your real range |
 | `portrait` | dashed frame | A photo (or delete the frame and keep it type-led) |
 | `project-1` … `project-4` | four self-initiated builds | Your own project facts once they are real client work |
 
