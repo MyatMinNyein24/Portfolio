@@ -19,6 +19,19 @@
 
 ---
 
+## Live demos
+
+Each build has a live demo (buttons sit under each project's list on the site):
+
+| Build | Demo |
+|---|---|
+| BrightNest Home Services | [brightnest.infinityfreeapp.com](https://brightnest.infinityfreeapp.com/) |
+| Harborstone Financial | [harborstonefinancial.infinityfreeapp.com](https://harborstonefinancial.infinityfreeapp.com/) |
+| Localcraft Renovation | [localcraft.infinityfreeapp.com](https://localcraft.infinityfreeapp.com/) |
+| Northstar Advisory | [northstaradvisory.infinityfreeapp.com](https://northstaradvisory.infinityfreeapp.com/) |
+
+---
+
 ## What's real
 
 This site is built and maintained by **Myat Min Nyein**. Current details reflected here match the live site:
@@ -28,10 +41,10 @@ This site is built and maintained by **Myat Min Nyein**. Current details reflect
 - **Location:** Yangon, Myanmar — based there, working remotely
 - **Availability:** Available for new projects
 - **Portfolio:** 4 self-initiated builds
-- **Project rate:** $500 / $1,500 (quoted after audit)
+- **Typical project rate:** $500 / $1,500 (quoted after audit)
 - **Visual style:** Type-led design — no photo, the brand is structure and type
 
-**The four case studies are self-initiated builds.** The screenshots and build details are real (Harborstone is the custom WordPress + ACF piece); there are no invented metrics, and each Result line says so plainly. There are no live URLs yet — the builds live in their own source folders — so per-project links are omitted and the section ends with an offer to walk through any build on a call. When a build becomes paid client work, its Result line is updated with what actually happened.
+**The four case studies are self-initiated builds.** The screenshots and build details are real (Harborstone is the custom WordPress + ACF piece); there are no invented metrics, and each Result line says so plainly. Each build has a live demo, linked from a button under its list on the site and from the demos table above. When a build becomes paid client work, its Result line is updated with what actually happened.
 
 ---
 
